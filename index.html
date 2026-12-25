@@ -112,7 +112,7 @@
 
   .glass { background: var(--card); border: 1px solid var(--line); border-radius: 22px; backdrop-filter: blur(14px) saturate(130%); -webkit-backdrop-filter: blur(14px) saturate(130%); box-shadow: 0 20px 50px rgba(0,0,0,.35); }
   .grid { display: grid; gap: 20px; }
-  .g2 { grid-template-columns: repeat(auto-fit, minmax(min(400px, 100%), 1fr)); }
+  .g2 { grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); }
   .g4 { grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); }
 
   .card { position: relative; padding: 30px; transform-style: preserve-3d; transition: transform .25s var(--ease), border-color .3s, box-shadow .3s; will-change: transform; overflow: hidden; }
@@ -282,14 +282,7 @@
       <p class="sub"><span data-en>A selection of what I build.</span><span data-ar>نماذج مما أبنيه.</span></p>
     </div>
     <div class="grid g2">
-      <div class="glass card tilt reveal">
-        <div class="ico">🏢</div>
-        <h3><span data-en>Business platforms</span><span data-ar>منصات الأعمال</span></h3>
-        <p><span data-en>Modular enterprise systems built in a team: authentication, HR management, financial module and cars/fleet management.</span>
-           <span data-ar>أنظمة مؤسسية معيارية بُنيت ضمن فريق: المصادقة، إدارة الموارد البشرية، الوحدة المالية، وإدارة السيارات والأسطول.</span></p>
-        <div class="tags"><span>API design</span><span>Role-based access</span><span>PR workflow</span></div>
-      </div>
-      <a class="glass card tilt reveal" style="--d:.1s" href="https://cutwave-rose.vercel.app" target="_blank" rel="noopener">
+      <a class="glass card tilt reveal" href="https://cutwave-rose.vercel.app" target="_blank" rel="noopener">
         <div class="ico">✂️</div>
         <h3>Cutwave</h3>
         <p><span data-en>Trim, compress and extract audio from video right in the browser. Files never leave your device.</span>
