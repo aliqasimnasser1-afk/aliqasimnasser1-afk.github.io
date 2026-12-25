@@ -112,7 +112,6 @@
 
   .glass { background: var(--card); border: 1px solid var(--line); border-radius: 22px; backdrop-filter: blur(14px) saturate(130%); -webkit-backdrop-filter: blur(14px) saturate(130%); box-shadow: 0 20px 50px rgba(0,0,0,.35); }
   .grid { display: grid; gap: 20px; }
-  .g2 { grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); }
   .g4 { grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); }
 
   .card { position: relative; padding: 30px; transform-style: preserve-3d; transition: transform .25s var(--ease), border-color .3s, box-shadow .3s; will-change: transform; overflow: hidden; }
@@ -140,22 +139,6 @@
   .marquee .track { display: flex; gap: 56px; width: max-content; animation: slide 30s linear infinite; font-weight: 800; font-size: 22px; color: rgba(255,255,255,.28); letter-spacing: 1px; }
   .marquee .track span::before { content: "✦"; color: var(--accent); margin-right: 56px; }
   @keyframes slide { to { transform: translateX(-50%); } }
-
-  /* live GitHub */
-  .gh-head { margin: 64px 0 22px; display: flex; justify-content: space-between; align-items: center; gap: 14px; flex-wrap: wrap; }
-  .gh-meta { display: flex; gap: 10px; flex-wrap: wrap; }
-  .chip { padding: 7px 14px; border-radius: 999px; font-size: 13px; color: var(--muted); background: rgba(255,255,255,.04); border: 1px solid var(--line); }
-  .chip b { color: #fff; font-weight: 800; }
-  .g3 { grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
-  .repo { display: flex; flex-direction: column; padding: 24px; }
-  .repo h4 { font-size: 18px; margin-bottom: 8px; word-break: break-word; }
-  .repo p { color: var(--muted); font-size: 14px; flex: 1; }
-  .repo .foot { margin-top: 16px; display: flex; gap: 14px; align-items: center; font-size: 13px; color: #f0c4c6; font-family: "JetBrains Mono", monospace; flex-wrap: wrap; }
-  .repo .lg::before { content: ""; display: inline-block; width: 9px; height: 9px; border-radius: 50%; background: var(--accent); margin-inline-end: 6px; box-shadow: 0 0 8px var(--accent); }
-  .skeleton { min-height: 150px; background: linear-gradient(100deg, rgba(255,255,255,.03) 30%, rgba(229,9,20,.12) 50%, rgba(255,255,255,.03) 70%); background-size: 200% 100%; animation: sk 1.4s linear infinite; }
-  @keyframes sk { to { background-position: -200% 0; } }
-  .gh-note { margin-top: 18px; color: var(--muted); }
-  .gh-note a { color: var(--accent2); text-decoration: underline; }
 
   .contact { text-align: center; }
   .contact h2::after { margin-left: auto; margin-right: auto; background: linear-gradient(90deg, transparent, var(--accent), transparent); }
@@ -191,7 +174,6 @@
     <ul>
       <li><a href="#about"><span data-en>About</span><span data-ar>نبذة</span></a></li>
       <li><a href="#services"><span data-en>Services</span><span data-ar>الخدمات</span></a></li>
-      <li><a href="#work"><span data-en>Work</span><span data-ar>الأعمال</span></a></li>
       <li><a href="#contact"><span data-en>Contact</span><span data-ar>تواصل</span></a></li>
     </ul>
     <button class="btn ghost lang" id="langBtn" type="button" aria-label="Switch language">عربي</button>
@@ -208,9 +190,7 @@
       <span data-ar>خريج علوم الحاسب وتقنية المعلومات من المدينة المنورة. أبني أنظمة Backend وواجهات API وأتمتة تعتمد عليها الشركات.</span>
     </p>
     <div class="btns reveal" style="--d:.4s">
-      <a class="btn primary magnetic" href="#work"><span data-en>View my work</span><span data-ar>شاهد أعمالي</span>
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-      <a class="btn ghost magnetic" href="#contact"><span data-en>Get in touch</span><span data-ar>تواصل معي</span></a>
+      <a class="btn primary magnetic" href="#contact"><span data-en>Get in touch</span><span data-ar>تواصل معي</span></a>
       <a class="btn ghost magnetic" href="https://github.com/aliqasimnasser1-afk" target="_blank" rel="noopener">
         <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a10.9 10.9 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg>GitHub</a>
     </div>
@@ -234,7 +214,6 @@
     </div>
     <div class="stats">
       <div class="glass stat reveal"><b data-count="680" data-suffix="+">0</b><small><span data-en>merged pull requests</span><span data-ar>طلب دمج (PR) مدموج</span></small></div>
-      <div class="glass stat reveal" style="--d:.08s"><b data-count="4">0</b><small><span data-en>business platforms</span><span data-ar>منصات أعمال</span></small></div>
       <div class="glass stat reveal" style="--d:.16s"><b data-count="200" data-suffix="+">0</b><small><span data-en>PRs merged in a month</span><span data-ar>PR مدموج في شهر</span></small></div>
       <div class="glass stat reveal" style="--d:.24s"><b>B.Sc.</b><small><span data-en>Computer Science &amp; IT</span><span data-ar>علوم الحاسب وتقنية المعلومات</span></small></div>
     </div>
@@ -274,58 +253,10 @@
   </div>
 </section>
 
-<section id="work">
-  <div class="wrap">
-    <div class="reveal">
-      <div class="eyebrow">// 03</div>
-      <h2><span data-en>Featured work</span><span data-ar>أعمال مختارة</span></h2>
-      <p class="sub"><span data-en>A selection of what I build.</span><span data-ar>نماذج مما أبنيه.</span></p>
-    </div>
-    <div class="grid g2">
-      <a class="glass card tilt reveal" href="https://cutwave-rose.vercel.app" target="_blank" rel="noopener">
-        <div class="ico">✂️</div>
-        <h3>Cutwave</h3>
-        <p><span data-en>Trim, compress and extract audio from video right in the browser. Files never leave your device.</span>
-           <span data-ar>قص الفيديو وضغطه واستخراج الصوت داخل المتصفح، وملفاتك لا تغادر جهازك.</span></p>
-        <div class="tags"><span>Next.js</span><span>TypeScript</span><span>WebCodecs</span><span>PWA</span></div>
-      </a>
-      <a class="glass card tilt reveal" style="--d:.1s" href="https://aliqasimnasser1-afk.github.io/rift/" target="_blank" rel="noopener">
-        <div class="ico">📡</div>
-        <h3>Rift</h3>
-        <p><span data-en>Send files directly between phone and PC. Scan a QR code, no upload and no account.</span>
-           <span data-ar>انقل ملفاتك مباشرة بين الجوال والكمبيوتر. امسح الـ QR وابدأ، بدون رفع وبدون حساب.</span></p>
-        <div class="tags"><span>WebRTC</span><span>JavaScript</span><span>PWA</span></div>
-      </a>
-      <a class="glass card tilt reveal" style="--d:.2s" href="https://aliqasimnasser1-afk.github.io/tuvex/" target="_blank" rel="noopener">
-        <div class="ico">🎬</div>
-        <h3>Tuvex</h3>
-        <p><span data-en>Cut and split videos in original quality, mute them or shrink their size, all in the browser.</span>
-           <span data-ar>قص الفيديو وقسّمه بجودته الأصلية، واكتم صوته أو صغّر حجمه، وكله داخل المتصفح.</span></p>
-        <div class="tags"><span>ffmpeg.wasm</span><span>JavaScript</span><span>PWA</span></div>
-      </a>
-    </div>
-
-    <div class="reveal gh-head">
-      <h3 style="font-size:22px"><span data-en>Latest on GitHub</span><span data-ar>آخر ما نشرته على GitHub</span></h3>
-      <div class="gh-meta">
-        <span class="chip"><b id="ghRepos">–</b> <span data-en>public repos</span><span data-ar>مشروع عام</span></span>
-        <span class="chip"><b id="ghFollowers">–</b> <span data-en>followers</span><span data-ar>متابع</span></span>
-        <span class="chip"><b id="ghStars">–</b> <span data-en>stars</span><span data-ar>نجمة</span></span>
-      </div>
-    </div>
-    <div class="grid g3" id="ghGrid" aria-live="polite">
-      <div class="glass card skeleton"></div><div class="glass card skeleton"></div><div class="glass card skeleton"></div>
-    </div>
-    <p class="gh-note" id="ghNote" hidden>
-      <span data-en>Couldn't load repositories right now. See them on </span><span data-ar>تعذر تحميل المشاريع الآن. شاهدها على </span><a href="https://github.com/aliqasimnasser1-afk?tab=repositories" target="_blank" rel="noopener">GitHub</a>.
-    </p>
-  </div>
-</section>
-
 <section id="contact" class="contact">
   <div class="wrap">
     <div class="glass cta reveal">
-      <div class="eyebrow">// 04</div>
+      <div class="eyebrow">// 03</div>
       <h2><span data-en>Let's work together</span><span data-ar>لنعمل معًا</span></h2>
       <p class="sub" style="margin-bottom:0"><span data-en>Open to collaboration, feedback and new opportunities.</span><span data-ar>منفتح على التعاون والملاحظات والفرص الجديدة.</span></p>
       <div class="btns">
@@ -464,52 +395,6 @@
       if (k < 1) requestAnimationFrame(s);
     })(t0);
   }
-
-  /* live GitHub data (public repos only) */
-  const USER = "aliqasimnasser1-afk", TTL = 10 * 60 * 1000;
-  async function ghGet(path) {
-    const key = "gh:" + path;
-    try {
-      const c = JSON.parse(sessionStorage.getItem(key) || "null");
-      if (c && Date.now() - c.t < TTL) return c.d;
-    } catch (e) {}
-    const r = await fetch("https://api.github.com" + path, { headers: { Accept: "application/vnd.github+json" } });
-    if (!r.ok) throw new Error(r.status);
-    const d = await r.json();
-    try { sessionStorage.setItem(key, JSON.stringify({ t: Date.now(), d })); } catch (e) {}
-    return d;
-  }
-  function repoCard(r, i) {
-    const a = document.createElement("a");
-    a.className = "glass card repo tilt reveal in"; a.href = r.html_url; a.target = "_blank"; a.rel = "noopener";
-    a.style.setProperty("--d", (i * .06) + "s");
-    const h = document.createElement("h4"); h.textContent = r.name;
-    const p = document.createElement("p"); p.textContent = r.description || "—";
-    const f = document.createElement("div"); f.className = "foot";
-    if (r.language) { const l = document.createElement("span"); l.className = "lg"; l.textContent = r.language; f.appendChild(l); }
-    const s = document.createElement("span"); s.textContent = "★ " + r.stargazers_count; f.appendChild(s);
-    a.append(h, p, f);
-    hookCard(a);
-    return a;
-  }
-  (async () => {
-    const grid = $("#ghGrid");
-    try {
-      const [u, repos] = await Promise.all([
-        ghGet("/users/" + USER),
-        ghGet("/users/" + USER + "/repos?per_page=100&sort=pushed")
-      ]);
-      const own = repos.filter(r => !r.fork && r.name.toLowerCase() !== USER && r.name.toLowerCase() !== USER + ".github.io")
-                       .sort((a, b) => new Date(b.pushed_at) - new Date(a.pushed_at));
-      $("#ghRepos").textContent = u.public_repos;
-      $("#ghFollowers").textContent = u.followers;
-      $("#ghStars").textContent = repos.reduce((n, r) => n + r.stargazers_count, 0);
-      grid.replaceChildren(...own.slice(0, 6).map(repoCard));
-      if (!own.length) { grid.replaceChildren(); $("#ghNote").hidden = false; }
-    } catch (e) {
-      grid.replaceChildren(); $("#ghNote").hidden = false;
-    }
-  })();
 
   /* card spotlight + 3D tilt */
   function hookCard(c) {
