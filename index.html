@@ -112,7 +112,7 @@
 
   .glass { background: var(--card); border: 1px solid var(--line); border-radius: 22px; backdrop-filter: blur(14px) saturate(130%); -webkit-backdrop-filter: blur(14px) saturate(130%); box-shadow: 0 20px 50px rgba(0,0,0,.35); }
   .grid { display: grid; gap: 20px; }
-  .g2 { grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); }
+  .g2 { grid-template-columns: repeat(auto-fit, minmax(min(400px, 100%), 1fr)); }
   .g4 { grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); }
 
   .card { position: relative; padding: 30px; transform-style: preserve-3d; transition: transform .25s var(--ease), border-color .3s, box-shadow .3s; will-change: transform; overflow: hidden; }
@@ -233,7 +233,7 @@
       <p class="sub"><span data-en>Clean code, solid architecture, steady delivery.</span><span data-ar>كود نظيف، هندسة متينة، وتسليم مستمر.</span></p>
     </div>
     <div class="stats">
-      <div class="glass stat reveal"><b data-count="580" data-suffix="+">0</b><small><span data-en>contributions / year</span><span data-ar>مساهمة في السنة</span></small></div>
+      <div class="glass stat reveal"><b data-count="680" data-suffix="+">0</b><small><span data-en>merged pull requests</span><span data-ar>طلب دمج (PR) مدموج</span></small></div>
       <div class="glass stat reveal" style="--d:.08s"><b data-count="4">0</b><small><span data-en>business platforms</span><span data-ar>منصات أعمال</span></small></div>
       <div class="glass stat reveal" style="--d:.16s"><b data-count="200" data-suffix="+">0</b><small><span data-en>PRs merged in a month</span><span data-ar>PR مدموج في شهر</span></small></div>
       <div class="glass stat reveal" style="--d:.24s"><b>B.Sc.</b><small><span data-en>Computer Science &amp; IT</span><span data-ar>علوم الحاسب وتقنية المعلومات</span></small></div>
@@ -289,13 +289,27 @@
            <span data-ar>أنظمة مؤسسية معيارية بُنيت ضمن فريق: المصادقة، إدارة الموارد البشرية، الوحدة المالية، وإدارة السيارات والأسطول.</span></p>
         <div class="tags"><span>API design</span><span>Role-based access</span><span>PR workflow</span></div>
       </div>
-      <div class="glass card tilt reveal" style="--d:.1s">
+      <a class="glass card tilt reveal" style="--d:.1s" href="https://cutwave-rose.vercel.app" target="_blank" rel="noopener">
+        <div class="ico">✂️</div>
+        <h3>Cutwave</h3>
+        <p><span data-en>Trim, compress and extract audio from video right in the browser. Files never leave your device.</span>
+           <span data-ar>قص الفيديو وضغطه واستخراج الصوت داخل المتصفح، وملفاتك لا تغادر جهازك.</span></p>
+        <div class="tags"><span>Next.js</span><span>TypeScript</span><span>WebCodecs</span><span>PWA</span></div>
+      </a>
+      <a class="glass card tilt reveal" style="--d:.1s" href="https://aliqasimnasser1-afk.github.io/rift/" target="_blank" rel="noopener">
+        <div class="ico">📡</div>
+        <h3>Rift</h3>
+        <p><span data-en>Send files directly between phone and PC. Scan a QR code, no upload and no account.</span>
+           <span data-ar>انقل ملفاتك مباشرة بين الجوال والكمبيوتر. امسح الـ QR وابدأ، بدون رفع وبدون حساب.</span></p>
+        <div class="tags"><span>WebRTC</span><span>JavaScript</span><span>PWA</span></div>
+      </a>
+      <a class="glass card tilt reveal" style="--d:.2s" href="https://aliqasimnasser1-afk.github.io/tuvex/" target="_blank" rel="noopener">
         <div class="ico">🎬</div>
-        <h3>VeloTok</h3>
-        <p><span data-en>Fast Telegram bot that downloads public TikTok videos, audio and photo posts.</span>
-           <span data-ar>بوت تيليجرام سريع لتنزيل فيديوهات وصوتيات وصور تيك توك العامة.</span></p>
-        <div class="tags"><span>Python</span><span>aiogram</span><span>yt-dlp</span><span>Docker</span></div>
-      </div>
+        <h3>Tuvex</h3>
+        <p><span data-en>Cut and split videos in original quality, mute them or shrink their size, all in the browser.</span>
+           <span data-ar>قص الفيديو وقسّمه بجودته الأصلية، واكتم صوته أو صغّر حجمه، وكله داخل المتصفح.</span></p>
+        <div class="tags"><span>ffmpeg.wasm</span><span>JavaScript</span><span>PWA</span></div>
+      </a>
     </div>
 
     <div class="reveal gh-head">
